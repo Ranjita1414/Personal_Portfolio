@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="design">
+      <div class="circle"></div>
+      <div class="circle"></div>
+    </div>
+    <div class="name">
+        <span class="first-letter">R</span>
+        <span class="letters">anjita.</span>
+    </div>
+        <div id="header">
+        <div class="container">
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        </div>
+        <div class="header-text">
+            <p>Software Developer</p>
+            <h1>Hi I'm <span>Ranjita</span><br> Goudappanavar From Haveri</h1>
+         <div class="btn-container">
+          <a href="https://github.com/Ranjita1414/Python-ML" target="_blank">View Project</a>
+        </div>
+      </div>
+    <div id="about">
+            <div class="container">
+         <div class="row">
+         <div class="about-col-1">
+            <img src="images/img.jpg">
+        </div>
+
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                    <p>"Motivated BCA student with knowledge in programming languages, web development, 
+                        and IT fundamentals. Skilled in problem-solving, team collaboration, 
+                        and eager to contribute to software development projects while expanding technical expertise."</p>
+
+            <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                <p class="tab-links" onclick="opentab('education')">Education</p>
+                <p class="tab-links" onclick="opentab('strength')">Strength</p>
+            </div>
+            <div class="tab-contents active-tab" id="skills">
+                <ul>
+                    <li><span>Technical Skills</span><br>Wed Design and Development,Data Visualization</li>
+                    <li><span>Programming languages</span><br>C,Python,Java</li>
+                    <li><span>Software Proficiency</span> <br>PyCharm,Oracle,Notepad++</li>
+                </ul>
+            </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>BCA</span><br>KLE GH BCA Haveri</li>
+                        <li><span>PUC</span><br>Government Girls PU College</li>
+                        <li><span>SSLC</span><br>Shri basaveshwara High School</li>
+                    </ul>
+            </div>
+                <div class="tab-contents" id="strength">
+                    <ul>
+                        <li><span>Cooking</span><br>Intrested in Cooking</li>
+                        <li><span>Traveling</span><br>I Love traveling</li>
+                        <li><span>Dance</span><br>I Enjoy the dance</li>
+                    </ul>
+                 </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     
+         <div id="contact">
+            <div class="container">
+                <div class="row">
+                    <div class="contact-left">
+                        <h1 class="sub-title">Contact Me</h1>
+                        <p>ranjita1414@gmail.com</p>
+                        <p>8792721516</p>
+                      
+                        <a href="Ranjita S G Resume.pdf" class="btn btn2" target="_blank">Resume</a>
+                            
+         <div class="btn-container">
+             <button>Hier Me</button>
+         </div>
+         </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                    </div>
+                </div>
+            </div>
+           
+        <script>
+
+          var tablinks = document.getElementsByClassName("tab-links");
+          var tabcontents = document.getElementsByClassName("tab-contents");
+          function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link")
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab")
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+          }
+            document.querySelector("button:nth-child(1)").onclick = function () {
+    alert("Thank You for Showing Interest!");
+  };
+
+        </script>
+</body>
+</html>
